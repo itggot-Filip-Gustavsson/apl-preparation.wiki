@@ -1,0 +1,1 @@
+att lära mig att CRUD med php och skicka information med XML mellan olika sidor
